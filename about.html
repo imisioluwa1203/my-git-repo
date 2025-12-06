@@ -2,8 +2,102 @@
 <html lang>
 <head>
   <title>Document</title>
+  <style>
+    body{
+      background-color:rgb(131, 11, 244);
+      margin: 0;
+    }
+    .header{
+      background-color: black;
+      height: 70px;
+      width: 100%;
+      margin: 0;
+      position: relative;
+      position: fixed;
+      top: 0;
+    }
+    .left-side{
+      color: white;
+      font-family: Arial, Helvetica, sans-serif;
+      position: absolute;
+      margin-top: 12px;
+      margin-left: 15px;
+      font-size: 25px;
+      cursor: pointer;
+    }
+    .right-side{
+       display: flex;
+      align-items: center;
+      /* justify-content: space-between; */
+      margin-left: 1250px;
+    }
+   .right-side div{
+    color: white;
+    margin: 30px;
+    font-size: 25px;
+     margin-top: 12px;
+     cursor: pointer;
+     text-decoration: none;
+   }
+  .home{
+    /* margin-right: 30px; */
+    text-decoration: none;
+  }
+  .right-side a{
+    text-decoration: none;
+  }
+  .right-side :hover .home,.right-side :hover .About, .right-side :hover .services,.right-side :hover .contact {
+    color: rgb(43, 43, 214);
+  }
+  .Container div{
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 50px;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 200px;
+  font-weight: bold;
+  }
+  .intro{
+  width: 450px;
+  margin-left: 700px;
+  font-weight: bold;
+  position: relative;
+  margin-top: 30px;
+  }
+.exp{
+   top: 70px;
+   position: absolute;
+   left: 760px;
+   font-weight: bold;
+}
+.service{
+  background-color: gold;
+  width: 500px;
+  margin-left: 600px;border-radius: 30px;
+
+}
+  </style>
 </head>
 <body>
-  <p>I am a student of a qudroid-academy</p>
+  <div>
+    <div class="header">
+      <div  class="left-side">MordernUI</div>
+      <div class="right-side">
+        <a href=""><div class="home">Home</div></a>
+         <a href=""><div class="services">Services</div></a>
+         <a href=""><div class="About">About</div></a>
+         <a href=""><div class="contact">Contact</div></a>
+      </div>
+    </div>
+ </div>
+ <div class="Container">
+  <div class="intro"> Elevate Your Web  </div>
+  <div class="exp">Experience</div>
+  <div>Create modern,fast and responsive websites with ease</div>
+   <div class="service">Explore Services</div>
+ </div>
+ </div>
 </body>
 </html>
